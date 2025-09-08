@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<beans xmlns="http://www.springframework.org/schema/beans"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="
+        http://www.springframework.org/schema/beans http://www.springframework.org/schema/beans/spring-beans.xsd">
+
+    <!-- bean definitions here -->
+    <bean id="x" class="com.supreme.xml.ex1.HollowCircle"/>
+    <bean id="y" class="com.supreme.xml.ex1.SolidCircle"/>
+    <bean id="cs" class="com.supreme.xml.ex1.CircleService">
+    	<property name="c" ref="x"/> <!--setter injection-->
+    	<!--<constructor-arg ref="y"/> constructor injection-->
+    </bean>
+</beans>

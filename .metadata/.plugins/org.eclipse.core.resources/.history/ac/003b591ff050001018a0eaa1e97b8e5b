@@ -1,0 +1,69 @@
+package com.capstone.project.mapper;
+
+import com.capstone.project.DTO.JobDTO;
+import com.capstone.project.dvo.Job;
+import java.util.ArrayList;
+import java.util.List;
+import javax.annotation.processing.Generated;
+import org.springframework.stereotype.Component;
+
+@Generated(
+    value = "org.mapstruct.ap.MappingProcessor",
+    date = "2025-06-24T12:06:45+0530",
+    comments = "version: 1.5.5.Final, compiler: javac, environment: Java 17.0.11 (Oracle Corporation)"
+)
+@Component
+public class JobMapperImpl implements JobMapper {
+
+    @Override
+    public JobDTO toDTO(Job job) {
+        if ( job == null ) {
+            return null;
+        }
+
+        long id = 0L;
+        String title = null;
+        String company = null;
+        String location = null;
+        String description = null;
+        String salaryRange = null;
+        List<String> requiredSkills = null;
+
+        id = job.getId();
+        title = job.getTitle();
+        company = job.getCompany();
+        location = job.getLocation();
+        description = job.getDescription();
+        salaryRange = job.getSalaryRange();
+        List<String> list = job.getRequiredSkills();
+        if ( list != null ) {
+            requiredSkills = new ArrayList<String>( list );
+        }
+
+        JobDTO jobDTO = new JobDTO( id, title, company, location, description, salaryRange, requiredSkills );
+
+        return jobDTO;
+    }
+
+    @Override
+    public Job toEntity(JobDTO jobDTO) {
+        if ( jobDTO == null ) {
+            return null;
+        }
+
+        Job job = new Job();
+
+        job.setId( jobDTO.getId() );
+        job.setTitle( jobDTO.getTitle() );
+        job.setCompany( jobDTO.getCompany() );
+        job.setLocation( jobDTO.getLocation() );
+        job.setDescription( jobDTO.getDescription() );
+        job.setSalaryRange( jobDTO.getSalaryRange() );
+        List<String> list = jobDTO.getRequiredSkills();
+        if ( list != null ) {
+            job.setRequiredSkills( new ArrayList<String>( list ) );
+        }
+
+        return job;
+    }
+}

@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<section name="Workbench">
+	<section name="MavenProjectWizardLocationPage">
+		<list key="location">
+			<item value="C:\Users\sinchana.k\OneDrive - ascendion\Desktop\STS_Practice\one-to-many-uni-directional\src\main\java\com\onetomanybi\copy\BiOneToManyDepartmentEmployee.java"/>
+			<item value="C:\Users\sinchana.k\OneDrive - ascendion\Desktop\STS_Practice\beyond-basics"/>
+			<item value="C:\Users\sinchana.k\OneDrive - ascendion\Desktop\STS_Practice\Jpa-example1"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArchetypePage">
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+	<section name="Maven2ProjectWizardArchifactPage">
+		<list key="package">
+		</list>
+		<list key="groupId">
+		</list>
+		<list key="artifactId">
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="MavenProjectWizardArtifactPage">
+		<list key="groupId">
+			<item value="com.sinchana"/>
+			<item value="springxml"/>
+			<item value="com.jpa.examples.association"/>
+			<item value="com.jpa.example"/>
+			<item value="sinchana"/>
+			<item value="Sinchana"/>
+			<item value="com.training.test"/>
+			<item value="com.junit.application1"/>
+		</list>
+		<list key="name">
+			<item value="Spring data jpa sample1"/>
+			<item value="spring app1 xml"/>
+			<item value="One-to-many-Unidirectional"/>
+			<item value="Jpa-example2"/>
+			<item value="Jpa-Example1"/>
+			<item value="junit-app2"/>
+			<item value="Junit app1"/>
+		</list>
+		<list key="artifactId">
+			<item value="Spring-data-jpa-sample1"/>
+			<item value="com.spring.app1"/>
+			<item value="one-to-many-uni-directional"/>
+			<item value="jpa-example"/>
+			<item value="app.jpa"/>
+			<item value="Jpa-example1"/>
+			<item value="junit-app2"/>
+			<item value="junit-app1"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+		<list key="version">
+			<item value="0.0.1-SNAPSHOT"/>
+		</list>
+	</section>
+	<section name="org.eclipse.m2e.core.pom.overview">
+	</section>
+	<section name="org.eclipse.m2e.core.pom.dependencies">
+	</section>
+	<section name="MavenProjectImportWizardPage">
+		<list key="rootDirectory">
+			<item value="C:\Users\sinchana.k\OneDrive - ascendion\Desktop\STS_Practice\product-rest-api"/>
+		</list>
+		<list key="projectNameTemplate">
+			<item value="[artifactId]"/>
+			<item value="[artifactId]-TRUNK"/>
+			<item value="[artifactId]-[version]"/>
+			<item value="[groupId].[artifactId]"/>
+			<item value="[groupId].[artifactId]-[version]"/>
+			<item value="[name]"/>
+		</list>
+	</section>
+</section>

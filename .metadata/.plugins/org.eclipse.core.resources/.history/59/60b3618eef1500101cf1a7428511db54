@@ -1,0 +1,10 @@
+
+public class DebitCardCheckout implements Checkout {
+	double availableBalance;
+	@Override
+	public void checkout(double checkOutAmount) {
+		
+		
+	}
+
+}

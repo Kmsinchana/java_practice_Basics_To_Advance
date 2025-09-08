@@ -1,0 +1,10 @@
+
+public class CircleMain1 {
+public static void main(String[] args) {
+	Circle solid = new SolidCircle();
+	solid.drawCircle();
+	
+	Circle hollow = new HollowCircle();
+	hollow.drawCircle();
+}
+}

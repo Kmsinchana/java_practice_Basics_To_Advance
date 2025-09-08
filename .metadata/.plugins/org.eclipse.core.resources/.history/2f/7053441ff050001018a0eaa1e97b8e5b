@@ -1,0 +1,77 @@
+package com.capstone.project.mapper;
+
+import com.capstone.project.DTO.ApplicationDTO;
+import com.capstone.project.dvo.Application;
+import com.capstone.project.dvo.Job;
+import javax.annotation.processing.Generated;
+import org.springframework.stereotype.Component;
+
+@Generated(
+    value = "org.mapstruct.ap.MappingProcessor",
+    date = "2025-06-24T12:06:44+0530",
+    comments = "version: 1.5.5.Final, compiler: javac, environment: Java 17.0.11 (Oracle Corporation)"
+)
+@Component
+public class ApplicationMapperImpl implements ApplicationMapper {
+
+    @Override
+    public ApplicationDTO toDto(Application application) {
+        if ( application == null ) {
+            return null;
+        }
+
+        long jobId = 0L;
+        long id = 0L;
+        String fullName = null;
+        String email = null;
+
+        jobId = applicationJobId( application );
+        id = application.getId();
+        fullName = application.getFullName();
+        email = application.getEmail();
+
+        ApplicationDTO applicationDTO = new ApplicationDTO( id, fullName, email, jobId );
+
+        return applicationDTO;
+    }
+
+    @Override
+    public Application toEntity(ApplicationDTO applicationDTO) {
+        if ( applicationDTO == null ) {
+            return null;
+        }
+
+        Application application = new Application();
+
+        application.setJob( applicationDTOToJob( applicationDTO ) );
+        application.setId( applicationDTO.getId() );
+        application.setFullName( applicationDTO.getFullName() );
+        application.setEmail( applicationDTO.getEmail() );
+
+        return application;
+    }
+
+    private long applicationJobId(Application application) {
+        if ( application == null ) {
+            return 0L;
+        }
+        Job job = application.getJob();
+        if ( job == null ) {
+            return 0L;
+        }
+        long id = job.getId();
+        return id;
+    }
+
+    protected Job applicationDTOToJob(ApplicationDTO applicationDTO) {
+        if ( applicationDTO == null ) {
+            return null;
+        }
+
+        Job job = new Job();
+
+        job.setId( applicationDTO.getJobId() );
+
+        return job;
+    }
+}

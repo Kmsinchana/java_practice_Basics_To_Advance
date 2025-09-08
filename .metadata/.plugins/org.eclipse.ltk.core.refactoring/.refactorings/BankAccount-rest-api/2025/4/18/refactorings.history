@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Copy element &apos;BankAccount.java&apos; to &apos;BankAccount-rest-api-consumer/src/main/java/com.boot.bankaccount&apos;&#x0D;&#x0A;- Original project: &apos;BankAccount-rest-api&apos;&#x0D;&#x0A;- Destination element: &apos;BankAccount-rest-api-consumer/src/main/java/com.boot.bankaccount&apos;&#x0D;&#x0A;- Original element: &apos;com.boot.bankaccount.dvo.BankAccount.java&apos;" description="Copy compilation unit" destination="=BankAccount-rest-api-consumer/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.boot.bankaccount" element1="/src\/main\/java=/optional=/true=/=/maven.pomderived=/true=/&lt;com.boot.bankaccount.dvo{BankAccount.java" files="0" flags="589830" folders="0" id="org.eclipse.jdt.ui.copy" policy="org.eclipse.jdt.ui.copyResources" stamp="1745737671245" units="1" version="1.0"/>
+</session>

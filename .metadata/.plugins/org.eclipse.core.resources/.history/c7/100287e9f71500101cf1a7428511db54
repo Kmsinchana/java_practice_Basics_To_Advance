@@ -1,0 +1,34 @@
+
+public class NewMainShape implements FinalShape{
+public static void main(String[] args) {
+	Shape s = new NewMainShape();
+	s.shapeDisplay();
+	//s.two();//invalid
+	
+	FinalShape f = new NewMainShape();
+}
+
+@Override
+public void shapeDisplay() {
+	// TODO Auto-generated method stub
+	
+}
+
+@Override
+public void extendedShapeDisplay() {
+	// TODO Auto-generated method stub
+	
+}
+
+@Override
+public void two() {
+	// TODO Auto-generated method stub
+	
+}
+
+@Override
+public void three() {
+	// TODO Auto-generated method stub
+	
+}
+}

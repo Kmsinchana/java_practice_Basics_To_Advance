@@ -1,0 +1,5 @@
+
+public interface ExtendedShape extends Shape{
+	public abstract void extendedShapeDisplay();
+	public void two();
+}

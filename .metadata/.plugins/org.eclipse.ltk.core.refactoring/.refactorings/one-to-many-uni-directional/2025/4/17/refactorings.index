@@ -1,0 +1,5 @@
+1745227698052	Copy package
+1745227749679	Rename type 'Department'
+1745227758400	Rename type 'Employee'
+1745227777884	Rename type 'OneToManyDepartmentEmployee'
+1745227946430	Encapsulate field 'departmentDup, ...'
